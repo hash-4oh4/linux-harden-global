@@ -1,0 +1,9 @@
+CIS CONTROL IMPLEMENTATION
+
+1. Password Policy → PASS_MAX_DAYS, PASS_MIN_DAYS
+2. Network Security → UFW firewall rules
+3. Kernel Hardening → sysctl parameters
+4. Logging → auditd enabled
+5. Intrusion Prevention → fail2ban enabled
+6. Access Control → AppArmor enforced
+7. Attack Surface Reduction → service disabling & module blacklist
